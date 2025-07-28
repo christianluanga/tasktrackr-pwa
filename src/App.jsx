@@ -1,7 +1,8 @@
+import TaskManager from "./components/TaskManager";
 import "./App.css";
 
 function App() {
-  return <div class="text-xl">Task Trackr</div>;
+  return <TaskManager />;
 }
 
 export default App;
