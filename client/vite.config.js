@@ -10,9 +10,6 @@ export default defineConfig({
     tailwindcss(),
     VitePWA({
       registerType: "autoUpdate",
-      strategies: "injectManifest",
-      srcDir: "src",
-      filename: "custom-sw.ts",
       includeAssets: ["favicon.ico", "robots.txt", "apple-touch-icon.png"],
       manifest: {
         name: "Task Tracker",
@@ -50,13 +47,6 @@ export default defineConfig({
             purpose: "maskable",
           },
         ],
-      },
-      workbox: {
-        globPatterns: ["**/*.{js,css,html,png,jpg,svg,ico}"],
-        globIgnores: ["**/custom-sw.ts"],
-      },
-      injectManifest: {
-        globPatterns: ["**/*.{js,css,html,png,svg,webmanifest}"],
       },
     }),
   ],
